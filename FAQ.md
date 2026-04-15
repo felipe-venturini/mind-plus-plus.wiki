@@ -27,7 +27,7 @@ No. Claude writes the Markdown for you. You speak in natural language; Claude st
 Yes. Tell Claude your preferred language during setup (or anytime — `update my profile` works). Claude will write notes, briefs, and reviews in that language. The folder structure uses English names by design (for portability across languages and tools), but your *content* is in your language.
 
 ### What if I already have notes in Obsidian?
-Point Mind++ at your existing vault. The setup skill detects existing files and integrates without overwriting. New structure is added alongside what's already there.
+Point Mind++ at your existing vault. The setup-mind-plus-plus skill detects existing files and integrates without overwriting. New structure is added alongside what's already there.
 
 ### Can I use it without Obsidian?
 Yes — the plugin only needs a folder of `.md` files. But Obsidian is strongly recommended because graph view and backlinks are what make a vault feel like a second brain rather than just a folder.

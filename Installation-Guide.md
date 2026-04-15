@@ -72,13 +72,13 @@ See [Sync Strategies](Sync-Strategies) for a deeper comparison.
 4. Drag the `.plugin` file into the plugins area (or click Install)
 5. Confirm the installation
 
-## Step 7 — Run setup
+## Step 7 — Run setup-mind-plus-plus
 
 In Cowork, tell Claude:
 
 > **"set up my second brain"**
 
-The setup skill will:
+The setup-mind-plus-plus skill will:
 - Ask you about your work context (clients, products, tools)
 - Create the folder structure (`clients/`, `products/`, `operational/`, `personal/`, `shared/`, `inbox/`, `archive/`)
 - Write a personalized `CLAUDE.md` at the vault root so Claude remembers your preferences
