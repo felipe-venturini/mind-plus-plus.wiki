@@ -7,7 +7,8 @@ The [README](https://github.com/felipe-venturini/mind-plus-plus/blob/main/README
 ## Pages
 
 - **[Installation Guide](Installation-Guide)** — step-by-step install for first-time users, including troubleshooting
-- **[Specialists](Specialists)** — the `/specialist` skill, the universal judge, and the full 68-agent roster *(new in v1.2.0)*
+- **[Specialists](Specialists)** — the `/specialist` skill, the universal judge, and the full 68-agent roster where **every agent has its own page** *(new in v1.2.0)*
+  - Domain hubs: [Marketing](Specialists-Marketing) · [Tech](Specialists-Tech) · [Finance](Specialists-Finance) · [HR](Specialists-Hr) · [DP](Specialists-Dp) · [Legal](Specialists-Legal) · [Admin](Specialists-Admin) · [Core agents](Specialists-Core)
 - **[FAQ](FAQ)** — frequently asked questions about Mind++, Obsidian, Claude Cowork, and the vault
 - **[Sync Strategies](Sync-Strategies)** — compare Obsidian Git, cloud folders (Drive / OneDrive / Dropbox / iCloud), and mobile access
 

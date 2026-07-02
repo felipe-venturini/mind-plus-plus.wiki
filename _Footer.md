@@ -1,0 +1,1 @@
+Mind++ is co-authored by [Felipe Venturini](https://github.com/felipe-venturini) and [sioux1to1](https://github.com/sioux1to1). MIT-licensed · [Repo](https://github.com/felipe-venturini/mind-plus-plus) · [Specialists](Specialists)
