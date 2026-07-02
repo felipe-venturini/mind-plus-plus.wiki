@@ -148,4 +148,4 @@ Browse a whole domain via its hub, or jump straight to any specialist's page.
 - **Two experts gave different numbers.** The judge surfaces both with their sources — it
   won't silently pick one.
 
-See also the [FAQ](FAQ) and the [Installation Guide](Installation-Guide).
+See also: [Skills](Skills) · [Vault Structure](Vault-Structure) · [FAQ](FAQ) · [Installation Guide](Installation-Guide).

@@ -2,8 +2,18 @@
 
 - [Home](Home)
 - [Installation Guide](Installation-Guide)
+- [Vault Structure](Vault-Structure)
+- [Connectors](Connectors)
 - [Sync Strategies](Sync-Strategies)
 - [FAQ](FAQ)
+
+### Skills (13)
+- [All skills](Skills)
+- *Setup & profile:* [Setup Mind++](Skill-setup-mind-plus-plus) · [User Profile](Skill-user-profile)
+- *Meetings:* [New Meeting](Skill-new-meeting) · [Process Meeting Emails](Skill-process-meeting-emails) · [Meeting Prep](Skill-meeting-prep)
+- *Capture & triage:* [Capture Idea](Skill-capture-idea) · [Process Inbox](Skill-process-inbox) · [New Decision](Skill-new-decision)
+- *Knowledge & analysis:* [Knowledge Search](Skill-knowledge-search) · [Specialist](Specialists)
+- *Briefings & reporting:* [Daily Brief](Skill-daily-brief) · [Weekly Review](Skill-weekly-review) · [Stakeholder Update](Skill-stakeholder-update)
 
 ### Specialists
 - [Overview & routing](Specialists)
