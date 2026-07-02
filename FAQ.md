@@ -99,7 +99,7 @@ Check `.auto-memory/MEMORY.md` in your vault. That's Claude's long-term memory. 
 Follow the format in any existing `skills/core/{name}/SKILL.md` and open a PR. See [CONTRIBUTING.md](https://github.com/felipe-venturini/mind-plus-plus/blob/main/CONTRIBUTING.md).
 
 ### I want to add a new specialist agent
-Drop a file at `agents/{domain}/{discipline}/{role}.md` with a fully-qualified `name:` and `domain:`/`discipline:` frontmatter, register it in `plugin.json`, and open a PR. The `/specialist` skill discovers it by `domain` automatically. See the [Specialists](Specialists) page and [CONTRIBUTING.md](https://github.com/felipe-venturini/mind-plus-plus/blob/main/CONTRIBUTING.md).
+Drop a flat file at `agents/{domain}__{discipline}__{role}.md` (double underscore between hierarchy levels, single within a name) with a fully-qualified `name:` and `domain:`/`discipline:` frontmatter, then open a PR. Claude auto-discovers it (no `plugin.json` edit) and the `/specialist` skill routes by `domain` automatically. See the [Specialists](Specialists) page and [CONTRIBUTING.md](https://github.com/felipe-venturini/mind-plus-plus/blob/main/CONTRIBUTING.md).
 
 ### I want to translate the README
 Add `README.{lang}.md` in the root and update the language banner in all existing READMEs. Open a PR.

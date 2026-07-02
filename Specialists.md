@@ -56,11 +56,13 @@ The **judge decides** (routing + arbitration); the **skill dispatches and writes
 
 ## How specialists are organized
 
-Agents live on disk as `agents/{domain}/{discipline}/{role}.md` and are discovered by
-their `domain:` frontmatter field. Each agent's `name:` is the fully-qualified
-`{domain}-{discipline}-{role}` (e.g. `marketing-bi-data-analyst`) — that name, not the
-file path, is the dispatch key. Adding a new specialist needs no change to the skill or
-the judge; see [CONTRIBUTING.md](https://github.com/felipe-venturini/mind-plus-plus/blob/main/CONTRIBUTING.md).
+Agents are flat files named `agents/{domain}__{discipline}__{role}.md` (double
+underscore between hierarchy levels, single underscore within a name — BI/database
+style, e.g. `marketing__bi__data_analyst.md`). Claude auto-discovers them and the
+`specialist` skill routes by their `domain:` frontmatter field. Each agent's `name:`
+is the fully-qualified `{domain}-{discipline}-{role}` (e.g. `marketing-bi-data-analyst`)
+— that name, not the file path, is the dispatch key. Adding a new specialist needs no
+change to the skill or the judge; see [CONTRIBUTING.md](https://github.com/felipe-venturini/mind-plus-plus/blob/main/CONTRIBUTING.md).
 
 ---
 
