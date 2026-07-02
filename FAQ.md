@@ -63,8 +63,11 @@ Your notes get replicated to that cloud service (Drive, OneDrive, Dropbox, iClou
 - **Skills** run in your main conversation with Claude. They're like specialized modes Claude enters when you ask for something specific (`brief`, `new meeting`, `process inbox`).
 - **Agents** run in an isolated sub-conversation. They don't clutter your main chat — they do heavy work (like reading 30 files) and return a clean result.
 
+### What is the `/specialist` skill?
+It's the single entry point to Mind++'s 65 domain specialists (marketing, tech, finance, HR, DP, legal, admin). You invoke it by **domain** — `/specialist marketing ...`, `/specialist finance ...` — and a universal *judge* picks the right experts, reconciles their read-only analyses, and proposes a vault-grounded deliverable that's written **only after you confirm**. Full details and the complete roster are on the [Specialists](Specialists) page.
+
 ### Can I edit or disable a skill?
-Yes. Each skill lives in `skills/{name}/SKILL.md` inside the plugin. You can open it, modify it, or create your own. See [CONTRIBUTING.md](https://github.com/felipe-venturini/mind-plus-plus/blob/main/CONTRIBUTING.md) on the main repo.
+Yes. Each skill lives in `skills/core/{name}/SKILL.md` inside the plugin. You can open it, modify it, or create your own. See [CONTRIBUTING.md](https://github.com/felipe-venturini/mind-plus-plus/blob/main/CONTRIBUTING.md) on the main repo.
 
 ### Can I change the schedule of the daily brief / weekly review?
 Yes. Tell Claude "change my daily brief to 9am" or "disable the weekly review". Scheduled tasks in Cowork are editable anytime.
@@ -93,7 +96,10 @@ Check `.auto-memory/MEMORY.md` in your vault. That's Claude's long-term memory. 
 ## Contributing
 
 ### I want to add a new skill
-Follow the format in any existing `skills/{name}/SKILL.md` and open a PR. See [CONTRIBUTING.md](https://github.com/felipe-venturini/mind-plus-plus/blob/main/CONTRIBUTING.md).
+Follow the format in any existing `skills/core/{name}/SKILL.md` and open a PR. See [CONTRIBUTING.md](https://github.com/felipe-venturini/mind-plus-plus/blob/main/CONTRIBUTING.md).
+
+### I want to add a new specialist agent
+Drop a file at `agents/{domain}/{discipline}/{role}.md` with a fully-qualified `name:` and `domain:`/`discipline:` frontmatter, register it in `plugin.json`, and open a PR. The `/specialist` skill discovers it by `domain` automatically. See the [Specialists](Specialists) page and [CONTRIBUTING.md](https://github.com/felipe-venturini/mind-plus-plus/blob/main/CONTRIBUTING.md).
 
 ### I want to translate the README
 Add `README.{lang}.md` in the root and update the language banner in all existing READMEs. Open a PR.
